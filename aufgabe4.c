@@ -3,6 +3,7 @@
 int main()
 {
     int zahl;
+  
     printf("geben sie eine eizahl: ");
     scanf("%d", &zahl);
 
